@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3ed">
+  <link rel="icon" href="data:,">
+  <title>Кухня в 3D</title>
+  <script type="module" crossorigin src="./assets/index-CQTtqQCQ.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-B-bmu_12.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-B_8GDl6D.css">
+</head>
+<body>
+  <main class="project">
+    <header class="project-header">
+      <div>
+        <h1>Кухня в 3D</h1>
+        <p>Перетащите для обзора. Нажмите на фасад, чтобы открыть.</p>
+      </div>
+      <div class="view-actions" aria-label="Управление сценой">
+        <button id="reset-camera" disabled>Исходный вид</button>
+        <button id="close-all" class="primary" disabled>Закрыть всё</button>
+      </div>
+    </header>
+
+    <section class="view-card" aria-label="Просмотр кухни">
+      <div class="viewport" id="viewport" aria-busy="true">
+        <img class="poster" src="./assets/preview.jpg" alt="Кухня со светлыми фасадами и барной стойкой">
+        <div class="load-message" id="load-message">
+          <span class="spinner" id="spinner" aria-hidden="true"></span>
+          <span id="load-text" role="status">Загружаем 3D-модель…</span>
+          <button type="button" class="primary" id="retry" hidden>Повторить</button>
+        </div>
+        <div class="hover-label" id="hover-label" hidden></div>
+      </div>
+      <footer class="viewer-bar">
+        <p class="camera-help"><span>Вращение · перетаскивание</span><span class="desktop-help">Масштаб · прокрутка</span><span class="touch-help">Масштаб · щипок</span></p>
+        <div class="section-control">
+          <label for="section" class="visually-hidden">Секция кухни</label>
+          <select id="section" disabled><option value="">Выбрать секцию</option></select>
+          <button id="toggle-section" disabled>Открыть</button>
+        </div>
+      </footer>
+    </section>
+    <p class="visually-hidden" id="section-status" role="status"></p>
+  </main>
+</body>
+</html>
