@@ -6,9 +6,9 @@
   <meta name="theme-color" content="#f6f3ed">
   <link rel="icon" href="data:,">
   <title>Кухня в 3D</title>
-  <script type="module" crossorigin src="./assets/index-CAeDILa5.js"></script>
+  <script type="module" crossorigin src="./assets/index-TAuLqh9T.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/three-B-bmu_12.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-B_8GDl6D.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-FUWRh3mU.css">
 </head>
 <body>
   <main class="project">
@@ -18,6 +18,7 @@
         <p>Перетащите для обзора. Нажмите на фасад, чтобы открыть.</p>
       </div>
       <div class="view-actions" aria-label="Управление сценой">
+        <button id="dimensions" aria-haspopup="dialog"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path transform="rotate(-45 12 12)" d="M1 7h22v10H1zM6 7v5m4-5v3m4-3v5m4-5v3"/></svg>Размеры</button>
         <button id="reset-camera" disabled>Исходный вид</button>
         <button id="close-all" class="primary" disabled>Закрыть всё</button>
       </div>
@@ -44,5 +45,23 @@
     </section>
     <p class="visually-hidden" id="section-status" role="status"></p>
   </main>
+  <dialog id="drawings" aria-labelledby="drawing-heading">
+    <header class="sheet-header">
+      <h2 id="drawing-heading">Размеры кухни <small>см</small></h2>
+      <button id="print" aria-label="Распечатать все схемы" title="Распечатать все схемы"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H2V9h20v9h-4M6 14h12v7H6zM17 11.5h2"/></svg><span>Печать</span></button>
+      <button id="exit-drawings" aria-label="Закрыть схему" autofocus><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 4l12 12M4 16L16 4"/></svg></button>
+    </header>
+    <div class="sheet-content">
+      <div class="sheet-tools">
+        <div id="views" role="group" aria-label="Выбрать вид"></div>
+        <div class="zoom" role="group" aria-label="Масштаб чертежа">
+          <button id="smaller" aria-label="Уменьшить">−</button>
+          <button id="fit" aria-label="Показать целиком">100%</button>
+          <button id="larger" aria-label="Увеличить">+</button>
+        </div>
+      </div>
+      <div id="sheets"></div>
+    </div>
+  </dialog>
 </body>
 </html>
